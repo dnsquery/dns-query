@@ -2006,6 +2006,17 @@
       "log": true
     },
     {
+      "name": "doh-cleanbrowsing-adult",
+      "endpoint": {
+        "protocol": "https:",
+        "host": "doh.cleanbrowsing.org",
+        "cors": true
+      },
+      "description": "CleanBrowsing Adult Filter.\nAvailable through servers in multiple locations around the world.\nBlocks adult, pornographic and explicit sites. Allows proxy and VPN domains and mixed-content sites. Google and Bing are set to Safe Mode.\nOperated by CleanBrowsing. Service page: https://cleanbrowsing.org/filters/",
+      "filter": true,
+      "cors": true
+    },
+    {
       "name": "doh-crypto-sx",
       "endpoint": {
         "protocol": "https:",
